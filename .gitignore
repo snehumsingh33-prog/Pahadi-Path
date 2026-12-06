@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vercel/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vercel
+pahadipath.db
+pahadipath.db-shm
+pahadipath.db-wal
+pahadipath.db-journal
